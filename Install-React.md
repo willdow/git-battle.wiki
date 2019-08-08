@@ -1,5 +1,6 @@
 # Install React without react-app 
 `npm init -y   //yes to all`
+
 `npm install react react-dom`
 
 Créer un fichier gitignore si on le publie sur github
