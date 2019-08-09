@@ -42,7 +42,7 @@ sayHelloKelly(); // Hello Kelly King
 Un prototype est une propriété dans une fonction qui pointe vers un objet 
 
 Lorsqu'on utilise new -> il faudrait changer l'objet par new
-
+## Filter/Map/Reduce
 1) Am I transforming an array into another array
 just by removing some elements? Use .filter
 
