@@ -1,4 +1,5 @@
 [Tuto link](https://learn.freecodecamp.org/front-end-libraries/react/)
+## Update state
 ```jsx
 class MyComponent extends React.Component {
   constructor(props){
