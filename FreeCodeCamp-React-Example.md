@@ -70,6 +70,8 @@ class MyForm extends React.Component {
         }
     };
 ```
+HandleXX est une méthode qui appartient à la classe, il n'appartient pas au state d'où le `this.haddleClick`
+State est une state qui appartient à la classe
 
 ## Pass State as Props to Child Components
 ```jsx
