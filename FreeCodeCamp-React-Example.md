@@ -104,3 +104,11 @@ class Navbar extends React.Component {
   }
 };
 ```
+## Condition display
+```jsx
+//if/else
+//function ternary
+condition ? true : false
+//just true
+{this.state.display && <h1>Displayed!</h1>}
+```
