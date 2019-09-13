@@ -161,7 +161,7 @@ class CheckUserAge extends React.Component {
 };
 ```
 
-##map() filter()
+## map() filter()
 ```jsx
 class MyComponent extends React.Component {
   constructor(props) {
