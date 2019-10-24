@@ -82,7 +82,7 @@
   };
 ```
 
-### 
+### Finish
 ```jsx
 // Redux:
 const ADD = 'ADD';
